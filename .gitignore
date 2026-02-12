@@ -1,0 +1,3 @@
+.github/
+prometheus/grafana-data/*
+elasticsearch_data/*
